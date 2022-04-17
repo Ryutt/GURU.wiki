@@ -1,4 +1,4 @@
-# OCP (Open/Close Principle) : 개방/ 폐쇄 원칙은?
+# OCP (Open-Close Principle) : 개방/ 폐쇄 원칙은?
 
 ### OCP 를 적용하는 상황은?
 1. 여러 속성(로직) 을 조합할수록 코드가 점점 복잡해짐
