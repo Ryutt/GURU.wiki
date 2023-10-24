@@ -7,12 +7,14 @@ Git command 활용
 - 
   - $ git branch -r
 
-
+- 깃 설정 조회
+git config --list
 
   - $ git log
   - $ git push
 
   - $ git branch
+  - $ git branch -a
   - $ git checkout devlop
   - $ git pull
   - $ git branch -d 27-std-searchalgorithm
@@ -33,3 +35,9 @@ Git command 활용
   - `$ git fetch origin`
   - `$ git branch -u origin/develop develop`
   - `$ git remote set-head origin -a`
+```
+git rebase -i --rebase-merge 0b964de
+git commit --amend
+git rebase --continue
+git push origin +develop
+```
