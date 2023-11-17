@@ -12,7 +12,9 @@
 
 <details>
 <summary> Git</summary>
+
 - [GIT](https://github.com/Ryutt/GURU/wiki/*Editting-%5BGit-%E2%80%90-commad%5D)
+
 </details>
 
 <details>
